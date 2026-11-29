@@ -1,10 +1,10 @@
 {
  "user": "JustLikeChuu",
- "generated_at": "2026-11-28 03:21 UTC",
- "total": 198,
- "active_days": 74,
- "current_streak": 18,
- "longest_streak": 18,
+ "generated_at": "2026-11-29 02:16 UTC",
+ "total": 203,
+ "active_days": 76,
+ "current_streak": 20,
+ "longest_streak": 20,
  "best_day": {
   "date": "2026-07-17",
   "count": 13
@@ -48,41 +48,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2025-11-23",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-24",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-25",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-26",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-27",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-28",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-29",
-   "count": 0,
-   "level": 0
-  },
   {
    "date": "2025-11-30",
    "count": 0,
@@ -1900,8 +1865,13 @@
   },
   {
    "date": "2026-11-28",
-   "count": 0,
-   "level": 0
+   "count": 1,
+   "level": 1
+  },
+  {
+   "date": "2026-11-29",
+   "count": 4,
+   "level": 2
   }
  ]
 }
