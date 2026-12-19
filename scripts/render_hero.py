@@ -26,8 +26,6 @@ LINES = [
     ("out", "[+] interning   DSO National Labs: AI-assisted fuzzing"),
     ("out", "[+] targeting   penetration testing / red teaming"),
     ("out", "[+] building    secure FTP & multiplayer Tetris in C"),
-    ("out", "[>] queued      AD lab / web app sec / LLM red teaming"),
-    ("out", "[~] training    HTB / THM / OSCP: on hold till post-DSO"),
     ("cmd", "echo $MOTTO"),
     ("out", "learn how it works. then learn how it breaks."),
 ]

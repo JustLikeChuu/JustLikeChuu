@@ -63,9 +63,4 @@ also:      cars, Gundams, coffee somewhere quiet
 - Reach me by [email](mailto:ethanngsq@gmail.com) or [LinkedIn](https://www.linkedin.com/in/ethan-ngsq/).
 - Not taking on community projects or collabs right now (internship + backlog).
 
-```console
-$ git push origin main
-Everything up-to-date
-```
-
 <p align="right"><img src="https://komarev.com/ghpvc/?username=JustLikeChuu&label=visitors&color=ffb000&style=flat-square" alt="profile views" /></p>
