@@ -8,11 +8,11 @@
   .ln{animation:fade .01s linear both}
   .blink{animation:blink 1.05s steps(1) infinite}
   .pulse{animation:pulse 2.4s ease-in-out infinite}
-  .av{animation:glitch 7s steps(1) 4.8s infinite}
+  .av{animation:glitch 7s steps(1) 4.6s infinite}
   @keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
   @keyframes fade{from{opacity:0}to{opacity:1}}
   @keyframes on{from{opacity:1}to{opacity:1}}
-  @keyframes t0{from{transform:translateX(0)}to{transform:translateX(52.2px)}}@keyframes t2{from{transform:translateX(0)}to{transform:translateX(104.4px)}}@keyframes t8{from{transform:translateX(0)}to{transform:translateX(95.7px)}}
+  @keyframes t0{from{transform:translateX(0)}to{transform:translateX(52.2px)}}@keyframes t2{from{transform:translateX(0)}to{transform:translateX(104.4px)}}@keyframes t6{from{transform:translateX(0)}to{transform:translateX(95.7px)}}
   @keyframes blink{0%{opacity:1}50%{opacity:0}}
   @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
   @keyframes scroll{from{transform:translateY(0)}to{transform:translateY(-16px)}}
@@ -142,20 +142,18 @@
     <g class="ln" style="animation-delay:2.30s"><text x="352" y="153" textLength="26.1" lengthAdjust="spacingAndGlyphs" fill="#ff4d3d" font-weight="700">[+]</text><text x="386.8" y="153" textLength="435.0" lengthAdjust="spacingAndGlyphs" fill="#ffd27a">interning&#160;&#160;&#160;DSO&#160;National&#160;Labs:&#160;AI-assisted&#160;fuzzing</text></g>
     <g class="ln" style="animation-delay:2.39s"><text x="352" y="178" textLength="26.1" lengthAdjust="spacingAndGlyphs" fill="#ff4d3d" font-weight="700">[+]</text><text x="386.8" y="178" textLength="391.5" lengthAdjust="spacingAndGlyphs" fill="#ffd27a">targeting&#160;&#160;&#160;penetration&#160;testing&#160;/&#160;red&#160;teaming</text></g>
     <g class="ln" style="animation-delay:2.48s"><text x="352" y="203" textLength="26.1" lengthAdjust="spacingAndGlyphs" fill="#ff4d3d" font-weight="700">[+]</text><text x="386.8" y="203" textLength="417.6" lengthAdjust="spacingAndGlyphs" fill="#ffd27a">building&#160;&#160;&#160;&#160;secure&#160;FTP&#160;&amp;&#160;multiplayer&#160;Tetris&#160;in&#160;C</text></g>
-    <g class="ln" style="animation-delay:2.57s"><text x="352" y="228" textLength="26.1" lengthAdjust="spacingAndGlyphs" fill="#ffb000" font-weight="700">[>]</text><text x="386.8" y="228" textLength="435.0" lengthAdjust="spacingAndGlyphs" fill="#ffd27a">queued&#160;&#160;&#160;&#160;&#160;&#160;AD&#160;lab&#160;/&#160;web&#160;app&#160;sec&#160;/&#160;LLM&#160;red&#160;teaming</text></g>
-    <g class="ln" style="animation-delay:2.66s"><text x="352" y="253" textLength="26.1" lengthAdjust="spacingAndGlyphs" fill="#a8740b" font-weight="700">[~]</text><text x="386.8" y="253" textLength="443.7" lengthAdjust="spacingAndGlyphs" fill="#ffd27a">training&#160;&#160;&#160;&#160;HTB&#160;/&#160;THM&#160;/&#160;OSCP:&#160;on&#160;hold&#160;till&#160;post-DSO</text></g>
-    <g class="ln" style="animation-delay:2.75s">
-      <text x="352" y="286" textLength="121.8" lengthAdjust="spacingAndGlyphs" fill="#ffb000" font-weight="700">ethan@sutd:~$&#160;</text>
-      <text x="473.8" y="286" textLength="95.7" lengthAdjust="spacingAndGlyphs" fill="#ffeccc">echo&#160;$MOTTO</text>
-      <rect class="cover" x="473.8" y="271.5" width="107.7" height="20.5" fill="#0d0a06" transform="translate(95.7 0)"
-        style="animation:t8 0.495s steps(11) 3.00s both"/>
-      <rect class="cur" x="473.8" y="273.5" width="8.7" height="15.5" fill="#ffb000" opacity="0" transform="translate(95.7 0)"
-        style="animation:t8 0.495s steps(11) 3.00s both, on 3.64s linear backwards"/>
+    <g class="ln" style="animation-delay:2.57s">
+      <text x="352" y="236" textLength="121.8" lengthAdjust="spacingAndGlyphs" fill="#ffb000" font-weight="700">ethan@sutd:~$&#160;</text>
+      <text x="473.8" y="236" textLength="95.7" lengthAdjust="spacingAndGlyphs" fill="#ffeccc">echo&#160;$MOTTO</text>
+      <rect class="cover" x="473.8" y="221.5" width="107.7" height="20.5" fill="#0d0a06" transform="translate(95.7 0)"
+        style="animation:t6 0.495s steps(11) 2.82s both"/>
+      <rect class="cur" x="473.8" y="223.5" width="8.7" height="15.5" fill="#ffb000" opacity="0" transform="translate(95.7 0)"
+        style="animation:t6 0.495s steps(11) 2.82s both, on 3.46s linear backwards"/>
     </g>
-    <g class="ln" style="animation-delay:3.69s"><text x="352" y="311" textLength="391.5" lengthAdjust="spacingAndGlyphs" fill="#ffd27a">learn&#160;how&#160;it&#160;works.&#160;then&#160;learn&#160;how&#160;it&#160;breaks.</text></g>
-    <g class="ln" style="animation-delay:3.78s">
-      <text x="352" y="336" textLength="121.8" lengthAdjust="spacingAndGlyphs" fill="#ffb000" font-weight="700">ethan@sutd:~$&#160;</text>
-      <rect class="blink" x="473.8" y="323.5" width="8.7" height="15.5" fill="#ffb000"/>
+    <g class="ln" style="animation-delay:3.51s"><text x="352" y="261" textLength="391.5" lengthAdjust="spacingAndGlyphs" fill="#ffd27a">learn&#160;how&#160;it&#160;works.&#160;then&#160;learn&#160;how&#160;it&#160;breaks.</text></g>
+    <g class="ln" style="animation-delay:3.60s">
+      <text x="352" y="286" textLength="121.8" lengthAdjust="spacingAndGlyphs" fill="#ffb000" font-weight="700">ethan@sutd:~$&#160;</text>
+      <rect class="blink" x="473.8" y="273.5" width="8.7" height="15.5" fill="#ffb000"/>
     </g>
   </g>
 

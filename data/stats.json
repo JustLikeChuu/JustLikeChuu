@@ -1,50 +1,25 @@
 {
  "user": "JustLikeChuu",
- "generated_at": "2026-12-19 00:41 UTC",
- "total": 227,
- "active_days": 95,
- "current_streak": 39,
- "longest_streak": 39,
- "best_day": {
-  "date": "2026-07-17",
-  "count": 13
- },
+ "generated_at": "2026-12-19 14:23 UTC",
+ "total": 238,
+ "active_days": 96,
+ "repos": 6,
  "languages": [
   {
    "name": "C",
-   "pct": 62.8
+   "pct": 67.6
   },
   {
    "name": "C++",
-   "pct": 24.1
-  },
-  {
-   "name": "Dart",
-   "pct": 5.7
+   "pct": 26.0
   },
   {
    "name": "Python",
-   "pct": 4.3
+   "pct": 4.7
   },
   {
    "name": "Shell",
-   "pct": 1.6
-  },
-  {
-   "name": "CMake",
-   "pct": 1.4
-  },
-  {
-   "name": "Swift",
-   "pct": 0.1
-  },
-  {
-   "name": "Kotlin",
-   "pct": 0.0
-  },
-  {
-   "name": "Objective-C",
-   "pct": 0.0
+   "pct": 1.7
   }
  ],
  "days": [
@@ -170,7 +145,7 @@
   },
   {
    "date": "2026-01-07",
-   "count": 1,
+   "count": 2,
    "level": 1
   },
   {
@@ -890,7 +865,7 @@
   },
   {
    "date": "2026-05-31",
-   "count": 1,
+   "count": 2,
    "level": 1
   },
   {
@@ -965,7 +940,7 @@
   },
   {
    "date": "2026-06-15",
-   "count": 1,
+   "count": 2,
    "level": 1
   },
   {
@@ -1065,8 +1040,8 @@
   },
   {
    "date": "2026-07-05",
-   "count": 2,
-   "level": 1
+   "count": 4,
+   "level": 2
   },
   {
    "date": "2026-07-06",
@@ -1166,7 +1141,7 @@
   {
    "date": "2026-07-25",
    "count": 7,
-   "level": 3
+   "level": 2
   },
   {
    "date": "2026-07-26",
@@ -1705,8 +1680,8 @@
   },
   {
    "date": "2026-11-10",
-   "count": 9,
-   "level": 3
+   "count": 14,
+   "level": 4
   },
   {
    "date": "2026-11-11",
@@ -1900,8 +1875,8 @@
   },
   {
    "date": "2026-12-19",
-   "count": 0,
-   "level": 0
+   "count": 1,
+   "level": 1
   }
  ]
 }
