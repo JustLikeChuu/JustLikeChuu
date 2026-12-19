@@ -4,7 +4,7 @@ Pull live profile data into data/stats.json:
   - daily contributions for the last year, scraped from the same public
     fragment GitHub's own profile page uses (counts private work if the
     profile shows it, no token needed)
-  - language bytes across your own public, non-fork repos (REST API)
+  - language bytes and a count of your own public, non-fork repos (REST API)
 
 Run daily by .github/workflows/refresh.yml.
 """
@@ -23,7 +23,8 @@ OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "st
 
 # Generated or doc-only languages that would otherwise drown out real code
 # (e.g. tofuFTP's HTML report). Edit to taste.
-SKIP_LANGS = {"HTML", "CSS", "Makefile", "Roff", "Batchfile", "PowerShell", "Dockerfile", "Jupyter Notebook"}
+SKIP_LANGS = {"HTML", "CSS", "Makefile", "Roff", "Batchfile", "PowerShell", "Dockerfile", "Jupyter Notebook",
+              "CMake", "Dart", "Swift", "Kotlin", "Objective-C"}
 SKIP_REPOS = {USER}  # the profile repo itself
 
 UA = {"User-Agent": "justlikechuu-profile-bot/1.0"}
@@ -49,21 +50,6 @@ def fetch_days():
     return days
 
 
-def streaks(days):
-    longest = run = 0
-    for d in days:
-        run = run + 1 if d["count"] else 0
-        longest = max(longest, run)
-    i = len(days) - 1
-    if days[i]["count"] == 0:
-        i -= 1  # today isn't over yet; don't break the streak on it
-    current = 0
-    while i >= 0 and days[i]["count"]:
-        current += 1
-        i -= 1
-    return current, longest
-
-
 def fetch_languages():
     h = dict(UA, Accept="application/vnd.github+json")
     if TOKEN:
@@ -71,10 +57,11 @@ def fetch_languages():
     repos = requests.get(f"https://api.github.com/users/{USER}/repos",
                          params={"per_page": 100, "type": "owner"}, headers=h, timeout=30)
     repos.raise_for_status()
-    totals = {}
+    totals, count = {}, 0
     for repo in repos.json():
         if repo["fork"] or repo["archived"] or repo["name"] in SKIP_REPOS:
             continue
+        count += 1
         r = requests.get(repo["languages_url"], headers=h, timeout=30)
         if r.ok:
             for lang, n in r.json().items():
@@ -82,33 +69,29 @@ def fetch_languages():
                     totals[lang] = totals.get(lang, 0) + n
     total = sum(totals.values()) or 1
     ranked = sorted(totals.items(), key=lambda kv: -kv[1])
-    return [{"name": k, "pct": round(v * 100 / total, 1)} for k, v in ranked]
+    return [{"name": k, "pct": round(v * 100 / total, 1)} for k, v in ranked], count
 
 
 def main():
     days = fetch_days()
-    current, longest = streaks(days)
-    best = max(days, key=lambda d: d["count"])
     try:
-        langs = fetch_languages()
+        langs, repos = fetch_languages()
     except requests.RequestException as e:
         print(f"languages skipped: {e}", file=sys.stderr)
-        langs = []
+        langs, repos = [], 0
     data = {
         "user": USER,
         "generated_at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "total": sum(d["count"] for d in days),
         "active_days": sum(1 for d in days if d["count"]),
-        "current_streak": current,
-        "longest_streak": longest,
-        "best_day": {"date": best["date"], "count": best["count"]},
+        "repos": repos,
         "languages": langs,
         "days": days,
     }
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w") as f:
         json.dump(data, f, indent=1)
-    print(f"{data['total']} contributions, streak {current}/{longest}, {len(langs)} languages")
+    print(f"{data['total']} contributions, {repos} repos, {len(langs)} languages")
 
 
 if __name__ == "__main__":

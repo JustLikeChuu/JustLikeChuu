@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" role="img" aria-label="About Ethan as a git log: diploma in Cybersecurity and Digital Forensics, Kaspersky presales internship, National Service, SUTD CS and Design, DSO internship on AI-assisted fuzzing, now building tofuFTP and tetriSH. Offensive training queued after DSO.">
+<title>git log: Ethan Ng</title>
+<style>
+  .draw{fill:none;stroke-width:2.2;stroke-linecap:butt;stroke-dasharray:1;animation:draw 1s linear both}
+  .ln{animation:fade .35s ease-out both}
+  .blink{animation:blink 1.05s steps(1) 3.1s infinite}
+  @keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+  @keyframes fade{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+  @keyframes blink{0%{opacity:1}50%{opacity:0}}
+  @media (prefers-reduced-motion:reduce){*{animation-duration:0s!important;animation-delay:0s!important;animation-iteration-count:1!important}}
+</style>
+<defs>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+    <rect width="4" height="1" fill="#000" opacity="0.35"/>
+  </pattern>
+  <radialGradient id="vig" cx="50%" cy="50%" r="75%">
+    <stop offset="60%" stop-color="#000" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#000" stop-opacity="0.55"/>
+  </radialGradient>
+  <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+    <feGaussianBlur stdDeviation="1.6" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter></defs>
+
+  <rect x="1" y="1" width="898" height="338" rx="10" fill="#0d0a06" stroke="#3d2b12" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="30" rx="10" fill="#120d07"/>
+  <rect x="1" y="21" width="898" height="10" fill="#120d07"/>
+  <line x1="1" y1="31" x2="899" y2="31" stroke="#3d2b12"/>
+  <circle cx="20" cy="16" r="5" fill="#ff4d3d"/>
+  <circle cx="38" cy="16" r="5" fill="#ffb000"/>
+  <circle cx="56" cy="16" r="5" fill="#4a3510"/>
+  <text x="450.0" y="20.5" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#a8740b">ethan@justlikechuu: ~/life (main)</text>
+  <g font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13.5">
+    <text x="28" y="56" font-size="13.5"><tspan fill="#ffb000" font-weight="700">$&#160;</tspan><tspan fill="#ffeccc">git log --graph --oneline --all</tspan></text>
+    <path class="draw" pathLength="1" d="M44 288 V138" stroke="#ffb000" style="animation-duration:2.56s;animation-delay:0.50s"/><path class="draw" pathLength="1" d="M44 168 C44 150.0 72 156.0 72 138 V78" stroke="#ff4d3d" style="animation-duration:1.04s;animation-delay:1.78s"/><g class="ln" style="animation-delay:2.74s"><circle cx="72" cy="78" r="6" fill="#0d0a06" stroke="#ff4d3d" stroke-width="2.2"/><circle cx="72" cy="78" r="2.6" fill="#ff4d3d"/><text x="104" y="82.5" textLength="56.7" lengthAdjust="spacingAndGlyphs" fill="#a8740b">f3a91c0</text><rect x="172.7" y="68" width="117.5" height="19" rx="4" fill="none" stroke="#ff4d3d"/><text x="179.7" y="82" font-size="11.5" textLength="103.5" lengthAdjust="spacingAndGlyphs" fill="#ff4d3d">feature/offense</text><text x="300.2" y="82.5" textLength="558.9" lengthAdjust="spacingAndGlyphs" fill="#ffd27a">queued:&#160;web&#160;app&#160;pentesting,&#160;AD&#160;home&#160;lab,&#160;LLM&#160;prompt-injection&#160;harness</text></g><g class="ln" style="animation-delay:2.42s"><circle cx="72" cy="108" r="6" fill="#0d0a06" stroke="#ff4d3d" stroke-width="2.2"/><circle cx="72" cy="108" r="2.6" fill="#ff4d3d"/><text x="104" y="112.5" textLength="56.7" lengthAdjust="spacingAndGlyphs" fill="#a8740b">9be0d27</text><text x="172.7" y="112.5" textLength="396.9" lengthAdjust="spacingAndGlyphs" fill="#ffd27a">on&#160;hold:&#160;HTB&#160;/&#160;THM&#160;/&#160;OSCP&#160;prep,&#160;resumes&#160;after&#160;DSO</text></g><g class="ln" style="animation-delay:2.10s"><circle cx="44" cy="138" r="6" fill="#0d0a06" stroke="#ffb000" stroke-width="2.2"/><circle cx="44" cy="138" r="2.6" fill="#ffb000" class="blink"/><text x="104" y="142.5" textLength="56.7" lengthAdjust="spacingAndGlyphs" fill="#a8740b">c0ffee1</text><rect x="172.7" y="128" width="96.8" height="19" rx="4" fill="none" stroke="#ffb000"/><text x="179.7" y="142" font-size="11.5" textLength="82.8" lengthAdjust="spacingAndGlyphs" fill="#ffb000">HEAD -&gt; main</text><text x="279.5" y="142.5" textLength="518.4" lengthAdjust="spacingAndGlyphs" fill="#ffeccc">wip:&#160;tofuFTP&#160;protocol&#160;build&#160;+&#160;tetriSH&#160;unicast&#160;fix&#160;for&#160;real&#160;Wi-Fi</text></g><g class="ln" style="animation-delay:1.78s"><circle cx="44" cy="168" r="6" fill="#0d0a06" stroke="#ffb000" stroke-width="2.2"/><circle cx="44" cy="168" r="2.6" fill="#ffb000"/><text x="104" y="172.5" textLength="56.7" lengthAdjust="spacingAndGlyphs" fill="#a8740b">d5011ab</text><rect x="172.7" y="158" width="62.3" height="19" rx="4" fill="none" stroke="#a8740b"/><text x="179.7" y="172" font-size="11.5" textLength="48.3" lengthAdjust="spacingAndGlyphs" fill="#a8740b">2026.09</text><text x="245.0" y="172.5" textLength="380.7" lengthAdjust="spacingAndGlyphs" fill="#ffd27a">intern&#160;@&#160;DSO&#160;National&#160;Labs:&#160;AI-assisted&#160;fuzzing</text></g><g class="ln" style="animation-delay:1.46s"><circle cx="44" cy="198" r="6" fill="#0d0a06" stroke="#ffb000" stroke-width="2.2"/><circle cx="44" cy="198" r="2.6" fill="#ffb000"/><text x="104" y="202.5" textLength="56.7" lengthAdjust="spacingAndGlyphs" fill="#a8740b">5ad7d3c</text><text x="172.7" y="202.5" textLength="437.4" lengthAdjust="spacingAndGlyphs" fill="#ffd27a">join&#160;SUTD:&#160;CS&#160;&amp;&#160;Design,&#160;Cybersecurity&#160;x&#160;AI,&#160;now&#160;Year&#160;3</text></g><g class="ln" style="animation-delay:1.14s"><circle cx="44" cy="228" r="6" fill="#0d0a06" stroke="#ffb000" stroke-width="2.2"/><circle cx="44" cy="228" r="2.6" fill="#ffb000"/><text x="104" y="232.5" textLength="56.7" lengthAdjust="spacingAndGlyphs" fill="#a8740b">a115e2b</text><text x="172.7" y="232.5" textLength="275.4" lengthAdjust="spacingAndGlyphs" fill="#ffd27a">serve:&#160;2&#160;years&#160;of&#160;National&#160;Service</text></g><g class="ln" style="animation-delay:0.82s"><circle cx="44" cy="258" r="6" fill="#0d0a06" stroke="#ffb000" stroke-width="2.2"/><circle cx="44" cy="258" r="2.6" fill="#ffb000"/><text x="104" y="262.5" textLength="56.7" lengthAdjust="spacingAndGlyphs" fill="#a8740b">ca5b3e1</text><rect x="172.7" y="248" width="62.3" height="19" rx="4" fill="none" stroke="#a8740b"/><text x="179.7" y="262" font-size="11.5" textLength="48.3" lengthAdjust="spacingAndGlyphs" fill="#a8740b">2021.09</text><text x="245.0" y="262.5" textLength="510.3" lengthAdjust="spacingAndGlyphs" fill="#ffd27a">intern&#160;@&#160;Kaspersky&#160;SG:&#160;presales&#160;engineer,&#160;KICS&#160;+&#160;MDR&#160;(extended)</text></g><g class="ln" style="animation-delay:0.50s"><circle cx="44" cy="288" r="6" fill="#0d0a06" stroke="#ffb000" stroke-width="2.2"/><circle cx="44" cy="288" r="2.6" fill="#ffb000"/><text x="104" y="292.5" textLength="56.7" lengthAdjust="spacingAndGlyphs" fill="#a8740b">d1b10a0</text><rect x="172.7" y="278" width="41.6" height="19" rx="4" fill="none" stroke="#a8740b"/><text x="179.7" y="292" font-size="11.5" textLength="27.6" lengthAdjust="spacingAndGlyphs" fill="#a8740b">init</text><text x="224.29999999999998" y="292.5" textLength="340.2" lengthAdjust="spacingAndGlyphs" fill="#ffd27a">diploma:&#160;Cybersecurity&#160;&amp;&#160;Digital&#160;Forensics</text></g>
+  </g>
+
+  <clipPath id="win"><rect x="1" y="1" width="898" height="338" rx="10"/></clipPath>
+  <g clip-path="url(#win)" pointer-events="none">
+    <rect width="900" height="340" fill="url(#scan)"/>
+    <rect width="900" height="340" fill="url(#vig)"/>
+  </g>
+</svg>

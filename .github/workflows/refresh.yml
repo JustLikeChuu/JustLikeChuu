@@ -1,6 +1,6 @@
 name: Refresh profile SVGs
 
-# Re-renders the hero + activity card. Daily for fresh stats, on demand from
+# Re-renders the hero, git log and stats cards. Daily for fresh stats, on demand from
 # the Actions tab, and whenever the scripts change.
 "on":
   schedule:
@@ -40,10 +40,13 @@ jobs:
       - name: Render SVGs
         run: |
           python scripts/render_hero.py
-          python scripts/render_activity.py
+          python scripts/render_gitlog.py
+          python scripts/render_stats.py
 
       - name: Commit if changed
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "chore: refresh profile svgs [skip ci]"
+          # Bot as author, so these commits never count on my contribution graph
+          commit_author: "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>"
           file_pattern: "assets/*.svg data/stats.json"
