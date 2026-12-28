@@ -8,11 +8,11 @@
   .ln{animation:fade .01s linear both}
   .blink{animation:blink 1.05s steps(1) infinite}
   .pulse{animation:pulse 2.4s ease-in-out infinite}
-  .av{animation:glitch 7s steps(1) 4.8s infinite}
+  .av{animation:glitch 7s steps(1) 4.7s infinite}
   @keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
   @keyframes fade{from{opacity:0}to{opacity:1}}
   @keyframes on{from{opacity:1}to{opacity:1}}
-  @keyframes t0{from{transform:translateX(0)}to{transform:translateX(52.2px)}}@keyframes t2{from{transform:translateX(0)}to{transform:translateX(104.4px)}}@keyframes t8{from{transform:translateX(0)}to{transform:translateX(95.7px)}}
+  @keyframes t0{from{transform:translateX(0)}to{transform:translateX(52.2px)}}@keyframes t2{from{transform:translateX(0)}to{transform:translateX(104.4px)}}@keyframes t6{from{transform:translateX(0)}to{transform:translateX(95.7px)}}
   @keyframes blink{0%{opacity:1}50%{opacity:0}}
   @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
   @keyframes scroll{from{transform:translateY(0)}to{transform:translateY(-16px)}}
