@@ -21,7 +21,7 @@ COMMITS = [
     (1, "9be0d27", [], "on hold: HTB / THM / OSCP prep, resumes after DSO"),
     (0, "c0ffee1", [("HEAD -> main", AMBER)], "wip: tofuFTP protocol build + tetriSH unicast fix for real Wi-Fi"),
     (0, "d5011ab", [("2026.09", AMBER_DIM)], "intern @ DSO National Labs: AI-assisted fuzzing"),
-    (0, "5ad7d3c", [], "join SUTD: CS & Design, Cybersecurity x AI, now Year 3"),
+    (0, "5ad7d3c", [], "join SUTD: CS & Design (Year 3), Cybersecurity + IoT & Intelligent Systems"),
     (0, "a115e2b", [], "serve: 2 years of National Service"),
     (0, "ca5b3e1", [("2021.09", AMBER_DIM)], "intern @ Kaspersky SG: presales engineer, KICS + MDR (extended)"),
     (0, "d1b10a0", [("init", AMBER_DIM)], "diploma: Cybersecurity & Digital Forensics"),

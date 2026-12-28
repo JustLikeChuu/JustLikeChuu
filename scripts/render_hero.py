@@ -21,13 +21,14 @@ PROMPT = "ethan@sutd:~$ "
 # Output lines may start with a tag: [+] active (red), [>] queued, [~] on hold.
 LINES = [
     ("cmd", "whoami"),
-    ("out", "Ethan Ng  //  CS @ SUTD, Year 3  //  Cybersecurity x AI"),
+    ("out", "Ethan Ng  //  CS @ SUTD, Year 3  //  Cybersecurity"),
     ("cmd", "cat ./status"),
     ("out", "[+] interning   DSO National Labs: AI-assisted fuzzing"),
-    ("out", "[+] targeting   penetration testing / red teaming"),
-    ("out", "[+] building    secure FTP & multiplayer Tetris in C"),
+    ("out", "[+] focus       offensive security / systems / networks"),
+    ("out", "[+] heading to  vulnerability research / red teaming"),
     ("cmd", "echo $MOTTO"),
     ("out", "learn how it works. then learn how it breaks."),
+    ("out", "then use AI to do both, faster and at scale."),
 ]
 
 FS = 14.5         # font size

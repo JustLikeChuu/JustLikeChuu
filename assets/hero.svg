@@ -8,11 +8,11 @@
   .ln{animation:fade .01s linear both}
   .blink{animation:blink 1.05s steps(1) infinite}
   .pulse{animation:pulse 2.4s ease-in-out infinite}
-  .av{animation:glitch 7s steps(1) 4.6s infinite}
+  .av{animation:glitch 7s steps(1) 4.8s infinite}
   @keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
   @keyframes fade{from{opacity:0}to{opacity:1}}
   @keyframes on{from{opacity:1}to{opacity:1}}
-  @keyframes t0{from{transform:translateX(0)}to{transform:translateX(52.2px)}}@keyframes t2{from{transform:translateX(0)}to{transform:translateX(104.4px)}}@keyframes t6{from{transform:translateX(0)}to{transform:translateX(95.7px)}}
+  @keyframes t0{from{transform:translateX(0)}to{transform:translateX(52.2px)}}@keyframes t2{from{transform:translateX(0)}to{transform:translateX(104.4px)}}@keyframes t8{from{transform:translateX(0)}to{transform:translateX(95.7px)}}
   @keyframes blink{0%{opacity:1}50%{opacity:0}}
   @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
   @keyframes scroll{from{transform:translateY(0)}to{transform:translateY(-16px)}}
@@ -130,7 +130,7 @@
       <rect class="cur" x="473.8" y="57.5" width="8.7" height="15.5" fill="#ffb000" opacity="0" transform="translate(52.2 0)"
         style="animation:t0 0.27s steps(6) 0.75s both, on 1.17s linear backwards"/>
     </g>
-    <g class="ln" style="animation-delay:1.22s"><text x="352" y="95" textLength="478.5" lengthAdjust="spacingAndGlyphs" fill="#ffd27a">Ethan&#160;Ng&#160;&#160;//&#160;&#160;CS&#160;@&#160;SUTD,&#160;Year&#160;3&#160;&#160;//&#160;&#160;Cybersecurity&#160;x&#160;AI</text></g>
+    <g class="ln" style="animation-delay:1.22s"><text x="352" y="95" textLength="435.0" lengthAdjust="spacingAndGlyphs" fill="#ffd27a">Ethan&#160;Ng&#160;&#160;//&#160;&#160;CS&#160;@&#160;SUTD,&#160;Year&#160;3&#160;&#160;//&#160;&#160;Cybersecurity</text></g>
     <g class="ln" style="animation-delay:1.31s">
       <text x="352" y="128" textLength="121.8" lengthAdjust="spacingAndGlyphs" fill="#ffb000" font-weight="700">ethan@sutd:~$&#160;</text>
       <text x="473.8" y="128" textLength="104.4" lengthAdjust="spacingAndGlyphs" fill="#ffeccc">cat&#160;./status</text>
@@ -140,8 +140,8 @@
         style="animation:t2 0.54s steps(12) 1.56s both, on 2.25s linear backwards"/>
     </g>
     <g class="ln" style="animation-delay:2.30s"><text x="352" y="153" textLength="26.1" lengthAdjust="spacingAndGlyphs" fill="#ff4d3d" font-weight="700">[+]</text><text x="386.8" y="153" textLength="435.0" lengthAdjust="spacingAndGlyphs" fill="#ffd27a">interning&#160;&#160;&#160;DSO&#160;National&#160;Labs:&#160;AI-assisted&#160;fuzzing</text></g>
-    <g class="ln" style="animation-delay:2.39s"><text x="352" y="178" textLength="26.1" lengthAdjust="spacingAndGlyphs" fill="#ff4d3d" font-weight="700">[+]</text><text x="386.8" y="178" textLength="391.5" lengthAdjust="spacingAndGlyphs" fill="#ffd27a">targeting&#160;&#160;&#160;penetration&#160;testing&#160;/&#160;red&#160;teaming</text></g>
-    <g class="ln" style="animation-delay:2.48s"><text x="352" y="203" textLength="26.1" lengthAdjust="spacingAndGlyphs" fill="#ff4d3d" font-weight="700">[+]</text><text x="386.8" y="203" textLength="417.6" lengthAdjust="spacingAndGlyphs" fill="#ffd27a">building&#160;&#160;&#160;&#160;secure&#160;FTP&#160;&amp;&#160;multiplayer&#160;Tetris&#160;in&#160;C</text></g>
+    <g class="ln" style="animation-delay:2.39s"><text x="352" y="178" textLength="26.1" lengthAdjust="spacingAndGlyphs" fill="#ff4d3d" font-weight="700">[+]</text><text x="386.8" y="178" textLength="443.7" lengthAdjust="spacingAndGlyphs" fill="#ffd27a">focus&#160;&#160;&#160;&#160;&#160;&#160;&#160;offensive&#160;security&#160;/&#160;systems&#160;/&#160;networks</text></g>
+    <g class="ln" style="animation-delay:2.48s"><text x="352" y="203" textLength="26.1" lengthAdjust="spacingAndGlyphs" fill="#ff4d3d" font-weight="700">[+]</text><text x="386.8" y="203" textLength="417.6" lengthAdjust="spacingAndGlyphs" fill="#ffd27a">heading&#160;to&#160;&#160;vulnerability&#160;research&#160;/&#160;red&#160;teaming</text></g>
     <g class="ln" style="animation-delay:2.57s">
       <text x="352" y="236" textLength="121.8" lengthAdjust="spacingAndGlyphs" fill="#ffb000" font-weight="700">ethan@sutd:~$&#160;</text>
       <text x="473.8" y="236" textLength="95.7" lengthAdjust="spacingAndGlyphs" fill="#ffeccc">echo&#160;$MOTTO</text>
@@ -151,9 +151,10 @@
         style="animation:t6 0.495s steps(11) 2.82s both, on 3.46s linear backwards"/>
     </g>
     <g class="ln" style="animation-delay:3.51s"><text x="352" y="261" textLength="391.5" lengthAdjust="spacingAndGlyphs" fill="#ffd27a">learn&#160;how&#160;it&#160;works.&#160;then&#160;learn&#160;how&#160;it&#160;breaks.</text></g>
-    <g class="ln" style="animation-delay:3.60s">
-      <text x="352" y="286" textLength="121.8" lengthAdjust="spacingAndGlyphs" fill="#ffb000" font-weight="700">ethan@sutd:~$&#160;</text>
-      <rect class="blink" x="473.8" y="273.5" width="8.7" height="15.5" fill="#ffb000"/>
+    <g class="ln" style="animation-delay:3.60s"><text x="352" y="286" textLength="382.8" lengthAdjust="spacingAndGlyphs" fill="#ffd27a">then&#160;use&#160;AI&#160;to&#160;do&#160;both,&#160;faster&#160;and&#160;at&#160;scale.</text></g>
+    <g class="ln" style="animation-delay:3.69s">
+      <text x="352" y="311" textLength="121.8" lengthAdjust="spacingAndGlyphs" fill="#ffb000" font-weight="700">ethan@sutd:~$&#160;</text>
+      <rect class="blink" x="473.8" y="298.5" width="8.7" height="15.5" fill="#ffb000"/>
     </g>
   </g>
 
